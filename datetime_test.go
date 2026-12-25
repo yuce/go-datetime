@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"codeberg.org/yuce/go-datetime"
+	"github.com/yuce/go-datetime"
 )
 
 // refTime is 2006-01-02 15:04:05 UTC (a Monday).

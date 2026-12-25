@@ -8,7 +8,7 @@ The `datetime` package provides a Go datetime type that wraps `time.Time` and im
 ## Install
 
 ```
-go get -u codeberg.org/yuce/go-datetime
+go get -u github.com/yuce/go-datetime
 ```
 
 ## Type Definition
@@ -71,7 +71,7 @@ The `DateTime` type is a type alias for `time.Time`, providing the same underlyi
 ## Example Usage
 
 ```go
-import "codeberg.org/yuce/go-datetime"
+import "github.com/yuce/go-datetime"
 
 dt := datetime.DateTime{time.Now()}
 
